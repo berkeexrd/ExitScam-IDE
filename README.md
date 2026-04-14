@@ -29,7 +29,7 @@ ExitScam IDE is a custom-built development environment engineered for speed, sty
 
 ## Download
 
-Head over to the [Releases](https://github.com/sezzyaep/exitscam-ide/releases) page and grab the latest `ExitScamIDE_Package.zip`.
+Head over to the [Releases](https://github.com/berkeexrd/exitscam-ide/releases) page and grab the latest `ExitScamIDE_Package.zip`.
 
 **Requirements:** Windows 10/11 (64-bit) · Visual C++ Redistributable 2022
 
